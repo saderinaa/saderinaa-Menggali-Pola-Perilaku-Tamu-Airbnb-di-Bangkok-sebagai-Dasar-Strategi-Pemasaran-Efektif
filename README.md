@@ -1,0 +1,1 @@
+# saderinaa-Menggali-Pola-Perilaku-Tamu-Airbnb-di-Bangkok-sebagai-Dasar-Strategi-Pemasaran-Efektif
